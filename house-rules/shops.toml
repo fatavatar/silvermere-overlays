@@ -1,0 +1,6 @@
+# The trainer in the Halls of the Dead (1/7110) and the Black Pit (1/7832).
+[[shop_change]]
+number = 7110   # Level100Trainer
+why = "it stopped at 220; 255 is the highest level the Sysop Trainer trains to"
+set = { maxlevel = 255 }
+was = { maxlevel = 220 }

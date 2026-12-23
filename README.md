@@ -12,6 +12,7 @@ silvermere's `docs/overlays.md` describes the format.
 | [`gilded-asylum`](gilded-asylum/README.md) | The sealed wards above the Padded Cells, levels 100–150, with a quest | `mudrev` |
 | [`rocspire`](rocspire/README.md) | Roc-haunted spires past Gloomy Mountain's Pinnacle, levels 150–200, with a class quest | `mudrev` |
 | [`ossuary-court`](ossuary-court/README.md) | A court of bone and ash beneath Lord Magnus's hut, levels 200–250, with a party raid and the alignment quests' 10th step | `mudrev`, `darkwood-quests` |
+| [`house-rules`](house-rules/README.md) | The Realm of Legends' own limits: stat maximums 100 higher for every race, and training to level 255 in the Halls of the Dead | `mudrev` |
 
 ## Using them
 

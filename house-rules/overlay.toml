@@ -1,0 +1,18 @@
+name = "house-rules"
+title = "House rules"
+description = "The Realm of Legends' own limits: higher stat maximums for every race, and training past level 220 in the Halls of the Dead."
+credits = "The Realm of Legends' own settings, on top of MudRev's races and trainers."
+after = ["mudrev"]
+# MudRev created five of the races and the trainer changed here.
+overrides = ["mudrev"]
+
+[[news]]
+date = "2026-12-23"
+kind = "change"
+title = "Room to grow"
+text = """
+Every race's stat maximums are 100 higher, in all six stats. What a point costs has not \
+changed: use `train stats` to spend your character points. Each race's help page, such as `help \
+human`, shows its new ranges.
+
+The trainer in the Halls of the Dead now trains to level 255. It used to stop at 220."""
