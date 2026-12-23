@@ -1,0 +1,93 @@
+# Every race's stat maximums, 100 above MudRev's. The minimums, and so what a point costs, are
+# unchanged. `was` is MudRev's value. Totals above 250 need a silvermere whose stat form follows
+# the race maximum.
+
+[[race_change]]
+number = 1   # Human
+set = { maxstr = 300, maxint = 300, maxwil = 300, maxagi = 300, maxhea = 300, maxcha = 230 }
+was = { maxstr = 200, maxint = 200, maxwil = 200, maxagi = 200, maxhea = 200, maxcha = 130 }
+
+[[race_change]]
+number = 2   # Dwarf
+set = { maxstr = 310, maxint = 260, maxwil = 290, maxagi = 260, maxhea = 310, maxcha = 220 }
+was = { maxstr = 210, maxint = 160, maxwil = 190, maxagi = 160, maxhea = 210, maxcha = 120 }
+
+[[race_change]]
+number = 3   # Gnome
+set = { maxstr = 260, maxint = 300, maxwil = 300, maxagi = 280, maxhea = 280, maxcha = 230 }
+was = { maxstr = 160, maxint = 200, maxwil = 200, maxagi = 180, maxhea = 180, maxcha = 130 }
+
+[[race_change]]
+number = 4   # Halfling
+set = { maxstr = 220, maxint = 260, maxwil = 280, maxagi = 340, maxhea = 280, maxcha = 240 }
+was = { maxstr = 120, maxint = 160, maxwil = 180, maxagi = 240, maxhea = 180, maxcha = 140 }
+
+[[race_change]]
+number = 5   # Elf
+set = { maxstr = 260, maxint = 320, maxwil = 300, maxagi = 310, maxhea = 280, maxcha = 250 }
+was = { maxstr = 160, maxint = 220, maxwil = 200, maxagi = 210, maxhea = 180, maxcha = 150 }
+
+[[race_change]]
+number = 6   # Half-Elf
+set = { maxstr = 260, maxint = 300, maxwil = 300, maxagi = 300, maxhea = 280, maxcha = 230 }
+was = { maxstr = 160, maxint = 200, maxwil = 200, maxagi = 200, maxhea = 180, maxcha = 130 }
+
+[[race_change]]
+number = 7   # Dark-Elf
+set = { maxstr = 270, maxint = 310, maxwil = 250, maxagi = 300, maxhea = 280, maxcha = 230 }
+was = { maxstr = 170, maxint = 210, maxwil = 150, maxagi = 200, maxhea = 180, maxcha = 130 }
+
+[[race_change]]
+number = 8   # Black-Orc
+set = { maxstr = 290, maxint = 270, maxwil = 270, maxagi = 280, maxhea = 300, maxcha = 210 }
+was = { maxstr = 190, maxint = 170, maxwil = 170, maxagi = 180, maxhea = 200, maxcha = 110 }
+
+[[race_change]]
+number = 9   # Goblin
+set = { maxstr = 240, maxint = 290, maxwil = 280, maxagi = 300, maxhea = 280, maxcha = 250 }
+was = { maxstr = 140, maxint = 190, maxwil = 180, maxagi = 200, maxhea = 180, maxcha = 150 }
+
+[[race_change]]
+number = 10   # Half-Ogre
+set = { maxstr = 330, maxint = 225, maxwil = 240, maxagi = 225, maxhea = 310, maxcha = 200 }
+was = { maxstr = 230, maxint = 125, maxwil = 140, maxagi = 125, maxhea = 210, maxcha = 100 }
+
+[[race_change]]
+number = 11   # Kang
+set = { maxstr = 300, maxint = 260, maxwil = 270, maxagi = 260, maxhea = 290, maxcha = 230 }
+was = { maxstr = 200, maxint = 160, maxwil = 170, maxagi = 160, maxhea = 190, maxcha = 130 }
+
+[[race_change]]
+number = 12   # Nekojin
+set = { maxstr = 280, maxint = 280, maxwil = 270, maxagi = 310, maxhea = 290, maxcha = 240 }
+was = { maxstr = 180, maxint = 180, maxwil = 170, maxagi = 210, maxhea = 190, maxcha = 140 }
+
+[[race_change]]
+number = 13   # Gaunt One
+set = { maxstr = 260, maxint = 320, maxwil = 260, maxagi = 280, maxhea = 280, maxcha = 230 }
+was = { maxstr = 160, maxint = 220, maxwil = 160, maxagi = 180, maxhea = 180, maxcha = 130 }
+
+[[race_change]]
+number = 14   # Troll
+set = { maxstr = 330, maxint = 240, maxwil = 270, maxagi = 280, maxhea = 320, maxcha = 220 }
+was = { maxstr = 230, maxint = 140, maxwil = 170, maxagi = 180, maxhea = 220, maxcha = 120 }
+
+[[race_change]]
+number = 15   # Wood-Elf
+set = { maxstr = 280, maxint = 320, maxwil = 300, maxagi = 320, maxhea = 280, maxcha = 250 }
+was = { maxstr = 180, maxint = 220, maxwil = 200, maxagi = 220, maxhea = 180, maxcha = 150 }
+
+[[race_change]]
+number = 16   # Quickling
+set = { maxstr = 250, maxint = 270, maxwil = 290, maxagi = 350, maxhea = 280, maxcha = 240 }
+was = { maxstr = 150, maxint = 170, maxwil = 190, maxagi = 250, maxhea = 180, maxcha = 140 }
+
+[[race_change]]
+number = 17   # Dragonkin
+set = { maxstr = 320, maxint = 290, maxwil = 290, maxagi = 290, maxhea = 310, maxcha = 230 }
+was = { maxstr = 220, maxint = 190, maxwil = 190, maxagi = 190, maxhea = 210, maxcha = 130 }
+
+[[race_change]]
+number = 18   # Serpentkin
+set = { maxstr = 320, maxint = 290, maxwil = 290, maxagi = 290, maxhea = 310, maxcha = 230 }
+was = { maxstr = 220, maxint = 190, maxwil = 190, maxagi = 190, maxhea = 210, maxcha = 130 }
