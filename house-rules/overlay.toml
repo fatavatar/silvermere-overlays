@@ -12,6 +12,7 @@ kind = "change"
 title = "Room to grow"
 text = """
 Every race's stat maximums are 100 higher, in all six stats. What a point costs has not \
-changed: use `train stats` to spend your character points.
+changed: use `train stats` to spend your character points. Each race's help page, such as `help \
+human`, shows its new ranges.
 
 The trainer in the Halls of the Dead now trains to level 255. It used to stop at 220."""
